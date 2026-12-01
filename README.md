@@ -81,6 +81,9 @@ For v1, use `AHI := new AutoHotInterception()` and `Func("Remap")` as the callba
 
 ## Features and compatibility
 
+AutoHotInterceptor uses the classic Interceptor Keyboard & Mouse driver. See [Keyboard Mouse READ](https://titancsa.github.io/projects/interceptor-keyboard-mouse-read/) for development with the separate Windows class-read SDK.
+
+
 - Individual keyboards/mouse devices; VID/PID, duplicate-device instance and hardware-ID lookup.
 - Single-key, whole-keyboard, individual-button, all-button and relative/absolute movement subscriptions.
 - Optional blocking, sequential/concurrent callbacks, context-sensitive ordinary AutoHotkey hotkeys, unsubscribe and `SetState()`.
