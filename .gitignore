@@ -7,3 +7,6 @@ bin/
 *.suo
 *.zip
 *.log
+/driver/*
+!/driver/InterceptorSetup.exe
+!/driver/InterceptorSetupConsole.exe
